@@ -54,3 +54,11 @@
 - **MAX-чат:** https://max.ru/se14716344_bot
 - **Email:** yrimad@gmail.com
 - **Публикации и профили:** [Хабр](https://habr.com/ru/users/Yantynov/) · [Дзен](https://dzen.ru/id/6a6905eb2549bf211ea6b0bc) · [Пикабу](https://pikabu.ru/@damiryantynov) · [Executive.ru](https://www.e-xecutive.ru/users/1917396-damir-yantynov) · [Pressfeed](https://pressfeed.ru/people/299144) · [ProductRadar](https://productradar.ru/user/damiryantynov/) · [Яндекс Исполнители](https://uslugi.yandex.ru/profile/IpYantynovDamirRashitovich-3503721)
+
+---
+
+## Open Source
+
+- **[open-webui-vision-bridge](https://github.com/telis702/open-webui-vision-bridge)** — Open WebUI Pipeline Filter connecting local `qwen2.5vl:latest` OCR to text-only `qwen2.5:32b` over Ollama (2× RTX 3090).
+- **[152fz-site-audit](https://github.com/telis702/152fz-site-audit)** — Zero-dependency Python CLI scanner for common Russian 152-FZ website compliance indicators.
+- Официальная страница автора: [damir-it.ru/about](https://damir-it.ru/about)
